@@ -27,8 +27,8 @@ images:
 #   goharbor/harbor-db:v2.7.0: registry.cn-beijing.aliyuncs.com/paas-k8s/harbor-db
 #   goharbor/redis-photon:v2.7.0: registry.cn-beijing.aliyuncs.com/paas-k8s/harbor-redis-photon
 #   goharbor/harbor-exporter:v2.7.0: registry.cn-beijing.aliyuncs.com/paas-k8s/harbor-exporter
-#  eclipse-temurin:8u482-b08-jdk-alpine,8u482-b08-jre-alpine: registry.cn-beijing.aliyuncs.com/officialimage/eclipse-temurin-amd64
-#  eclipse-temurin:8u482-b08-jdk-noble,8u482-b08-jre-noble: registry.cn-beijing.aliyuncs.com/officialimage/eclipse-temurin-amd64
+  eclipse-temurin:8u512-b09-jdk-alpine,8u512-b09-jre-alpine: registry.cn-beijing.aliyuncs.com/officialimage/eclipse-temurin-amd64
+  eclipse-temurin:8u512-b09-jdk-noble,8u512-b09-jre-noble: registry.cn-beijing.aliyuncs.com/officialimage/eclipse-temurin-amd64
 #  eclipse-temurin:17.0.21_9-jre-alpine,17.0.21_9-jdk-alpine: registry.cn-beijing.aliyuncs.com/officialimage/eclipse-temurin-amd64
 #  eclipse-temurin:17.0.21_9-jre-noble,17.0.21_9-jdk-noble: registry.cn-beijing.aliyuncs.com/officialimage/eclipse-temurin-amd64
 #  eclipse-temurin:21.0.13_9-jre-alpine,21.0.13_9-jdk-alpine: registry.cn-beijing.aliyuncs.com/officialimage/eclipse-temurin-amd64
@@ -58,7 +58,7 @@ images:
 #  percona/mongodb_exporter:0.54.0: registry.cn-beijing.aliyuncs.com/officialimage/mongodb-exporter-amd64
 #  postgres:17.6-bookworm: registry.cn-beijing.aliyuncs.com/officialimage/postgres-amd64
 #  zookeeper only x86
-  zookeeper:3.8.8: registry.cn-beijing.aliyuncs.com/officialimage/zookeeper
+#  zookeeper:3.8.8: registry.cn-beijing.aliyuncs.com/officialimage/zookeeper
 #  danielqsj/kafka-exporter:v1.9.0: registry.cn-beijing.aliyuncs.com/officialimage/kafka-exporter-amd64
 #  apache/kafka:3.9.1: registry.cn-beijing.aliyuncs.com/officialimage/kafka-amd64
 #  docker.elastic.co/elasticsearch/elasticsearch:8.19.25: registry.cn-beijing.aliyuncs.com/officialimage/elasticsearch
