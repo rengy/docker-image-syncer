@@ -3,7 +3,7 @@ auth:
     username: $USERNAME
     password: $PASSWORD
 images:
-#  eclipse-temurin:8u482-b08-jdk-noble,8u482-b08-jre-noble: registry.cn-beijing.aliyuncs.com/officialimage/eclipse-temurin-arm64
+  eclipse-temurin:8u512-b09-jdk-noble,8u512-b09-jre-noble: registry.cn-beijing.aliyuncs.com/officialimage/eclipse-temurin-arm64
 #  eclipse-temurin:17.0.21_9-jre-noble,17.0.21_9-jdk-noble: registry.cn-beijing.aliyuncs.com/officialimage/eclipse-temurin-arm64
 #  eclipse-temurin:21.0.13_9-jre-alpine,21.0.13_9-jdk-alpine: registry.cn-beijing.aliyuncs.com/officialimage/eclipse-temurin-arm64
 #  eclipse-temurin:21.0.13_9-jre-noble,21.0.13_9-jdk-noble: registry.cn-beijing.aliyuncs.com/officialimage/eclipse-temurin-arm64
@@ -27,7 +27,7 @@ images:
 #  oliver006/redis_exporter:v1.83.0: registry.cn-beijing.aliyuncs.com/officialimage/redis_exporter-arm64
 #  mysql:8.0.46-oracle: registry.cn-beijing.aliyuncs.com/officialimage/mysql-arm64
 #  prom/mysqld-exporter:v0.19.0: registry.cn-beijing.aliyuncs.com/officialimage/mysqld-exporter-arm64
-  mongo:7.0.48: registry.cn-beijing.aliyuncs.com/officialimage/mongo-arm64
+#  mongo:7.0.48: registry.cn-beijing.aliyuncs.com/officialimage/mongo-arm64
 #  mongo-express:1.0.2-20-alpine3.19: registry.cn-beijing.aliyuncs.com/officialimage/mongo-express-arm64
 #  percona/mongodb_exporter:0.54.0: registry.cn-beijing.aliyuncs.com/officialimage/mongodb-exporter-arm64
 #  zookeeper:3.8.6: registry.cn-beijing.aliyuncs.com/officialimage/zookeeper
